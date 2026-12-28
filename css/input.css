@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Font ---------- */
+@font-face {
+  font-family: Inter;
+  src: url("/fonts/inter.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* ---------- Shared by every page ---------- */
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { font-family: Inter, system-ui, sans-serif; }
+section[id] { scroll-margin-top: 16px; }
+:focus-visible { outline: 3px solid #4f46e5; outline-offset: 3px; }
+.wrap { max-width: 1216px; margin: 0 auto; padding-left: clamp(20px, 4vw, 32px); padding-right: clamp(20px, 4vw, 32px); }
+.wrap.narrow { max-width: 720px; }
+.center { text-align: center; }
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 12px; top: 12px; z-index: 10; background: #fff; color: #4338ca; padding: 10px 16px; border-radius: 8px; }
+
+.site-header { background: #fff; border-bottom: 1px solid #e5e7eb; }
+.site-header nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 32px; padding-top: 10px; padding-bottom: 10px; }
+.site-header a { min-height: 44px; display: flex; align-items: center; }
+.site-header .brand { color: #4f46e5; font-size: 24px; font-weight: 700; }
+.site-header .links { display: flex; flex-wrap: wrap; gap: 0 clamp(16px, 2.4vw, 34px); font-size: 17px; font-weight: 500; color: #374151; }
+.site-header .links a:hover { color: #4f46e5; text-decoration: underline; }
+
+.site-footer { background: #1f2937; color: #fff; text-align: center; font-size: 16px; padding: 32px 0; }
+.site-footer .links { margin-top: 6px; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 26px; }
+.site-footer a { min-height: 44px; display: inline-flex; align-items: center; }
+.site-footer a:hover { text-decoration: underline; }
+.site-footer :focus-visible, .hero :focus-visible { outline-color: #fde047; }
+
+/* ---------- Home page and app pages ---------- */
+.site { background: #fff; color: #374151; font-size: 18px; line-height: 1.65; }
+.site h2 { font-size: clamp(30px, 3vw, 40px); line-height: 1.15; font-weight: 700; letter-spacing: -0.01em; text-align: center; color: #1f2937; }
+.site h3 { font-size: 21px; line-height: 1.25; font-weight: 700; color: #1f2937; }
+.site h1.plain { font-size: clamp(34px, 4vw, 48px); font-weight: 800; color: #1f2937; }
+.section { padding: 80px 0; }
+.tint { background: #f3f4f6; }
+.lead { margin: 14px 0 32px; text-align: center; }
+
+.btn { font-weight: 600; min-height: 52px; padding: 0 30px; border-radius: 26px; display: inline-flex; align-items: center; justify-content: center; }
+.btn-white { background: #fff; color: #4338ca; }
+.btn-outline { border: 2px solid #fff; color: #fff; }
+.btn-solid { background: #4f46e5; color: #fff; }
+.btn:hover { text-decoration: underline; }
+
+.hero { background: linear-gradient(90deg, #4f46e5, #9333ea); color: #fff; text-align: center; padding: 72px 0; }
+.hero img { margin: 0 auto; width: 220px; height: 220px; border-radius: 50%; object-fit: cover; border: 4px solid #fff; }
+.hero h1 { margin-top: 26px; font-size: clamp(38px, 4.6vw, 62px); line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; }
+.hero h1 span { color: #fde047; }
+.hero .title { margin-top: 12px; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.25; font-weight: 700; }
+.hero .intro { margin: 14px auto 0; max-width: 34em; font-size: 20px; line-height: 1.55; }
+.hero .buttons { margin-top: 30px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+
+.about { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 36px 56px; align-items: center; }
+.about > * { flex: 1 1 420px; min-width: 0; }
+.about p + p { margin-top: 18px; }
+.about img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; }
+
+.grid { display: grid; gap: 24px; }
+.site .grid { margin-top: 40px; }
+.grid-apps { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.grid-work { grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); }
+.grid-skills { grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 32px; }
+.grid-skills h3 { font-size: 20px; }
+.grid-skills ul { margin-top: 12px; display: grid; gap: 6px; }
+
+.card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; }
+.app-card { padding: 26px; display: flex; flex-direction: column; align-items: flex-start; }
+.app-card img { width: 76px; height: 76px; border-radius: 18px; }
+.app-card h3 { margin-top: 16px; }
+.app-card p { margin-top: 8px; font-size: 17px; line-height: 1.5; }
+.card-links { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.app-card .card-links { margin-top: auto; padding-top: 6px; }
+.card-links a { color: #4f46e5; font-size: 16px; font-weight: 600; text-decoration: underline; min-height: 44px; display: inline-flex; align-items: center; }
+.work-card { display: flex; flex-direction: column; }
+.work-card:hover { border-color: #4f46e5; }
+.work-card img { width: 100%; height: 170px; object-fit: cover; }
+.work-card > div { flex: 1; padding: 20px 22px 22px; display: flex; flex-direction: column; font-size: 16px; line-height: 1.5; }
+.work-card .role { margin: 3px 0 10px; font-weight: 600; color: #4f46e5; }
+.work-card .more { margin-top: auto; padding-top: 14px; font-weight: 600; color: #4f46e5; text-decoration: underline; }
+
+.contact { padding: clamp(20px, 3vw, 32px); display: flex; flex-direction: column; }
+.contact > label { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
+.contact > input, .contact > textarea { width: 100%; min-height: 48px; margin-bottom: 18px; padding: 10px 14px; border: 1px solid #6b7280; border-radius: 8px; background: #fff; color: #1f2937; }
+.contact .btn { align-self: center; }
+
+.app-hero { padding: 56px 0; }
+.app-hero img { width: 120px; height: 120px; border-radius: 28px; border: 0; }
+.app-info { display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: flex-start; justify-content: space-between; }
+.app-info > :first-child { flex: 1 1 420px; min-width: 0; max-width: 640px; }
+.app-info h2 { font-size: 28px; text-align: left; }
+.app-info h2:not(:first-child) { margin-top: 36px; }
+.app-info p { margin-top: 12px; }
+.app-info ul { margin-top: 12px; padding-left: 22px; list-style: disc; display: grid; gap: 6px; }
+.app-info .small { font-size: 15px; }
+.shots { display: flex; flex-wrap: wrap; gap: 20px; }
+.shots img { width: 213px; max-width: calc(50vw - 30px); height: auto; border-radius: 24px; }

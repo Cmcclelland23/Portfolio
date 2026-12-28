@@ -3,421 +3,299 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Camden McClelland | Portfolio</title>
-    <!-- css download -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Font download -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&
-    display=swap" rel="stylesheet">
-
-    <!-- Favicon -->
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <title>Camden McClelland | Lighting Designer &amp; iPhone App Developer</title>
+    <meta name="description" content="Camden McClelland is a lighting designer for live events with MediaQuest in Pittsburgh, an iPhone app developer, and a Michigan State game design graduate.">
+    <link rel="canonical" href="https://camdenm.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Camden McClelland">
+    <meta property="og:title" content="Camden McClelland | Lighting Designer &amp; iPhone App Developer">
+    <meta property="og:description" content="Camden McClelland is a lighting designer for live events with MediaQuest in Pittsburgh, an iPhone app developer, and a Michigan State game design graduate.">
+    <meta property="og:url" content="https://camdenm.com/">
+    <meta property="og:image" content="https://camdenm.com/images/share.jpg">
+    <meta property="og:image:alt" content="A stage lit by a row of blue and violet moving lights">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://camdenm.com/",
+  "name": "Camden McClelland | Lighting Designer & iPhone App Developer",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://camdenm.com/#person",
+    "name": "Camden McClelland",
+    "url": "https://camdenm.com/",
+    "image": "https://camdenm.com/images/home/camden-mcclelland.webp",
+    "jobTitle": "Lighting Designer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "MediaQuest",
+      "url": "https://mediaquest.biz/"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Michigan State University"
+    },
+    "knowsAbout": [
+      "Game design",
+      "Unreal Engine",
+      "UEFN",
+      "Unity",
+      "GameMaker",
+      "Stage lighting",
+      "Live video production",
+      "Digital marketing"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/camdenm/",
+      "https://github.com/Cmcclelland23",
+      "https://www.instagram.com/camden_mcclelland23/",
+      "https://www.instagram.com/Cmcclelland_Photography/",
+      "https://www.facebook.com/camden.mcclelland.58",
+      "https://apps.apple.com/us/developer/camden-mcclelland/id1881843656"
+    ]
+  }
+}
+    </script>
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/styles.css">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest">  
-    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5"> <!-- If you have a Safari pinned tab icon -->
-    <meta name="msapplication-TileColor" content="#da532c"> <!-- For Windows Tile icon -->
-    <meta name="theme-color" content="#6366f1"> <!-- For browser theme color -->
-    <meta name="description" content="Camden McClelland's professional portfolio showcasing expertise in video game design, UI/UX, digital marketing and much more. View my projects and experience."> <!-- Description for SEO -->
-
-    <script type="application/ld+json">
-     {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-         "name": "Camden McClelland's Portfolio",
-         "url": "https://camdenm.com",
-        "logo": "https://camdenm.com/images/CM.png",
-        "sameAs": [
-        "https://www.linkedin.com/in/camdenm/",
-        "https://www.instagram.com/camden_mcclelland23/",
-        "https://github.com/Cmcclelland23",
-        "https://www.facebook.com/camden.mcclelland.58"
-  ]
-   "alumniOf": {
-    "@type": "EducationalOrganization",
-    "name": "Michigan State University"
-    }
-}
-</script>
-
-
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #f8fafc; /* Light gray background */
-            color: #334155; /* Dark slate gray text */
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-    
-        section {
-            padding: 4rem 1rem;
-        }
-        @media (min-width: 768px) {
-            section {
-                padding: 6rem 2rem;
-            }
-        }
-
-        .card-border {
-            border: 1px solid #e2e8f0; /* Light gray border */
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
-        }
-    </style>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#4f46e5">
 </head>
-<body class="antialiased">
-
-    <!-- Header Section -->
-    <header class="bg-white shadow-sm py-4 sticky top-0 z-50">
-        <nav class="container mx-auto flex justify-between items-center px-4 md:px-8">
-            <!-- Logo/Name -->
-            <a href="index.html" class="text-2xl font-bold text-indigo-600 rounded-md p-2 hover:bg-indigo-50 transition duration-300">Camden McClelland</a>
-
-            <!-- Navigation Links (Hidden on mobile, shown on desktop) -->
-            <div class="hidden md:flex space-x-8">
-                <!-- <a href="blog.html" class="text-gray-600 hover:text-indigo-600 font-medium transition duration-300 rounded-md p-2 hover:bg-gray-100">Blog</a> -->
-                <a href="index.html#about" class="text-gray-600 hover:text-indigo-600 font-medium transition duration-300 rounded-md p-2 hover:bg-gray-100">About</a>
-                
-                <!-- Work Dropdown -->
-                <div class="relative group">
-                    <button id="work-dropdown-button" class="text-gray-600 hover:text-indigo-600 font-medium transition duration-300 rounded-md p-2 hover:bg-gray-100 flex items-center focus:outline-none">
-                        Work
-                        <svg class="ml-1 w-4 h-4 transform transition-transform duration-200" id="work-dropdown-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                    </button>
-                    <div id="work-dropdown-menu" class="absolute hidden bg-white shadow-lg rounded-md py-2 w-48 mt-2 z-10 border border-gray-200">
-                        <a href="Simcoach.html" class="block px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-300">Simcoach Games</a>
-                        <a href="mediaquest.html" class="block px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-300">MediaQuest</a>
-                        <a href="personal.html" class="block px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-300">Personal Projects</a>
-                        <a href="mobilenom.html" class="block px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-300">Mobile Nom</a>
-                        <a href="UEFN.html" class="block px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-300">UEFN</a>
-                        <a href="SpartanVision.html" class="block px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-300">Spartan Vision</a>
-                        <a href="Photography.html" class="block px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-300">Photography</a>
-                    </div>
-                </div>
-
-                <a href="Education.html" class="text-gray-600 hover:text-indigo-600 font-medium transition duration-300 rounded-md p-2 hover:bg-gray-100">Education</a>
-            <a href="index.html#skills" class="block px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-300">Skills</a>
-            <a href="index.html#contact" class="block px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-300">Contact</a>
+<body class="site">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+        <nav class="wrap" aria-label="Main">
+            <a class="brand" href="#home">Camden McClelland</a>
+            <div class="links">
+                <a href="#about">About</a>
+                <a href="#apps">Apps</a>
+                <a href="#work">Work</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
             </div>
-
-            <!-- Mobile Menu Button (Hamburger Icon) -->
-            <button id="mobile-menu-button" class="md:hidden text-gray-600 hover:text-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-md p-2 transition duration-300">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-                </svg>
-            </button>
         </nav>
-
-        <!-- Mobile Menu (Hidden by default, toggled by JS) -->
-        <div id="mobile-menu" class="hidden md:hidden bg-white py-2 shadow-md">
-            <a href="#about" class="block px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-300">About</a>
-            
-            <!-- Mobile Work Dropdown Toggle -->
-            <button id="mobile-work-toggle" class="w-full text-left px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-300 flex items-center justify-between focus:outline-none">
-                Work
-                <svg class="w-4 h-4 transform transition-transform duration-200" id="mobile-work-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-            </button>
-            <div id="mobile-work-submenu" class="hidden pl-8 py-1 bg-gray-50">
-                <a href="Simcoach.html" class="block px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-300">Simcoach Games</a>
-                <a href="mediaquest.html" class="block px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-300">MediaQuest</a>
-                <a href="personal.html" class="block px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-300">Personal Projects</a>
-                <a href="mobilenom.html" class="block px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-300">Mobile Nom</a>
-                <a href="UEFN.html" class="block px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-300">UEFN</a>
-                <a href="SpartanVision.html" class="block px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-300">Spartan Vision</a>
-                <a href="Photography.html" class="block px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-300">Photography</a>
-            </div>
-
-            <a href="Education.html" class="block px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-300">Education</a>
-            <a href="#skills" class="block px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-300">Skills</a>
-            <a href="#contact" class="block px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-300">Contact</a>
-        </div>
     </header>
 
-    <!-- About me -->
-    <section id="home" class="bg-gradient-to-r from-indigo-500 to-purple-600 text-white text-center py-20 md:py-32">
-        <div class="container mx-auto px-4 md:px-8">
-            <!-- Profile Image -->
-            <img src="images/SelfPortait.jpeg" alt="Camden McClelland Self Portrait" class="rounded-full mx-auto mb-6 w-64 h-64 object-cover object-top card-border">
-
-            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">
-                Hi, I'm <span class="text-yellow-300">Camden McClelland</span>
-            </h1>
-            <p class="text-xl md:text-2xl font-light mb-8 max-w-3xl mx-auto">
-                A passionate Video Game Designer/Marketer with a focus on creating immersive experiences through innovative environment design, UX/UI design, and social media strategy. I specialize in Unreal Engine, Unity, and C++, and I have a strong background in digital marketing and content creation.
-            </p>
-            <a href="#work" class="bg-white text-indigo-600 hover:bg-indigo-100 px-8 py-3 rounded-full font-semibold text-lg transition duration-300 ease-in-out transform hover:scale-105 shadow-lg">
-                View My Work
-            </a>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="bg-white py-16 md:py-24">
-        <div class="container mx-auto px-4 md:px-8 max-w-4xl">
-            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-gray-800">About Me</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
-                <div class="text-gray-700 leading-relaxed">
-                    <p class="mb-4">
-                        Beyond my technical and creative capabilities, I bring a diverse background in marketing, specifically in social media strategy, Adobe Creative products, and other industry-standard tools to drive brand visibility for any company. I thrive in dynamic environments where innovation and collaboration are key.
-                    </p>
-                    <p class="mb-4">
-                        My journey into video game design is fueled by a deep passion for creating immersive and engaging experiences. I love tackling complex design challenges and bringing unique ideas to life, always with the player experience at the forefront.
-                    </p>
-                    <p>
-                        I am constantly learning and adapting to new technologies and trends in the gaming industry, ensuring my skills remain cutting-edge and relevant.
-                    </p>
-                </div>
-                <div class="flex justify-center">
-                    <img src="images/Graduation.jpeg" alt="Graduation Picture" class="rounded-lg card-border">
+    <main id="main">
+        <!-- Intro -->
+        <section id="home" class="hero">
+            <div class="wrap">
+                <img src="images/home/camden-mcclelland.webp" alt="Camden McClelland smiling on a beach in front of a pier" width="220" height="220" fetchpriority="high">
+                <h1>Hi, I'm <span>Camden McClelland</span></h1>
+                <p class="title">Lighting Designer</p>
+                <p class="intro">I light live events with MediaQuest in Pittsburgh. I also make iPhone apps and games.</p>
+                <div class="buttons">
+                    <a class="btn btn-white" href="#work">View my work</a>
+                    <a class="btn btn-outline" href="#contact">Contact me</a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
- <section id="work" class="bg-gray-50 py-16 md:py-24">
-        <div class="container mx-auto px-4 md:px-8">
-            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">My Experience</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                <!-- Job Card 1: MediaQuest -->
-                <a href="mediaquest.html" class="bg-white rounded-lg p-6 card-border hover:shadow-xl transition duration-300 ease-in-out transform hover:-translate-y-1 block">
-                    <img src="images/Mediaquest.png" alt="MediaQuest Thumbnail" class="rounded-md mb-4 w-full h-40 object-cover">
-                    <h3 class="text-xl font-semibold mb-2 text-gray-800">MediaQuest</h3>
-                    <p class="text-gray-600 mb-4 text-sm">Video/Lighting Technician</p>
-                    <p class="text-gray-700 text-base mb-4 line-clamp-3">
-                        Contribute year round to the MediaQuest team, specializing in video and lighting production.
-                    </p>
-                    <span class="text-indigo-600 hover:text-indigo-800 font-medium">View Details &rarr;</span>
-                </a>
-
-                <!-- Mobile Nom -->
-                <a href="mobilenom.html" class="bg-white rounded-lg p-6 card-border hover:shadow-xl transition duration-300 ease-in-out transform hover:-translate-y-1 block">
-                    <img src="images/MobileNom.jpg" alt="MobileNom" class="rounded-md mb-4 w-full h-40 object-cover">
-                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Mobile Nom</h3>
-                    <p class="text-gray-600 mb-4 text-sm">Director of Marketing</p>
-                    <p class="text-gray-700 text-base mb-4 line-clamp-3">
-                        Selling the app to customers and creating content for socials
-                    </p>
-                    <span class="text-indigo-600 hover:text-indigo-800 font-medium">View Details &rarr;</span>
-                </a>
-
-                <!-- Simcoach -->
-                <a href="Simcoach.html" class="bg-white rounded-lg p-6 card-border hover:shadow-xl transition duration-300 ease-in-out transform hover:-translate-y-1 block">
-                    <img src="images/Simcoach.jpeg" alt="Simcoach Games Thumbnail" class="rounded-md mb-4 w-full h-40 object-cover">
-                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Simcoach Games</h3>
-                    <p class="text-gray-600 mb-4 text-sm">Freelance | Marketing</p>
-                    <p class="text-gray-700 text-base mb-4 line-clamp-3">
-                        In my role, I am responsible for creating a wide range of deliverables.
-                    </p>
-                    <span class="text-indigo-600 font-medium">View Details &rarr;</span>
-                </a>
-
-                <!-- Personal Projects -->
-                <a href="personal.html" class="bg-white rounded-lg p-6 card-border hover:shadow-xl transition duration-300 ease-in-out transform hover:-translate-y-1 block">
-                    <img src="images/crml.jpeg" alt="Personal Projects" class="rounded-md mb-4 w-full h-40 object-cover">
-                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Personal Projects</h3>
-                    <p class="text-gray-600 mb-4 text-sm">Showcase</p>
-                    <p class="text-gray-700 text-base mb-4 line-clamp-3">
-                        View my wide array of personal projects!
-                    </p>
-                    <span class="text-indigo-600 hover:text-indigo-800 font-medium">View Details &rarr;</span>
-                </a>
-
-                <!-- Job Card 5: UEFN -->
-                <a href="UEFN.html" class="bg-white rounded-lg p-6 card-border hover:shadow-xl transition duration-300 ease-in-out transform hover:-translate-y-1 block">
-                    <img src="images/Unreal.png" alt="Unreal Engine" class="rounded-md mb-4 w-full h-40 object-cover">
-                    <h3 class="text-xl font-semibold mb-2 text-gray-800">UEFN</h3>
-                    <p class="text-gray-600 mb-4 text-sm">Game Designer/Developer</p>
-                    <p class="text-gray-700 text-base mb-4 line-clamp-3">
-                        Creating engaging and immersive environments using Unreal Engine for Fortnite.
-                    </p>
-                    <span class="text-indigo-600 hover:text-indigo-800 font-medium">View Details &rarr;</span>
-                </a>
-
-                <!-- Job Card 6: Big10 Network -->
-                <a href="SpartanVision.html" class="bg-white rounded-lg p-6 card-border hover:shadow-xl transition duration-300 ease-in-out transform hover:-translate-y-1 block">
-                    <img src="images/SpartanVision.jpeg" alt="Spartan Vision" class="rounded-md mb-4 w-full h-40 object-cover">
-                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Big10 Network</h3>
-                    <p class="text-gray-600 mb-4 text-sm">Camera and Graphics Operator</p>
-                    <p class="text-gray-700 text-base mb-4 line-clamp-3">
-                        Contributed to high quality sports broadcasts for Big10 Network.
-                    </p>
-                    <span class="text-indigo-600 hover:text-indigo-800 font-medium">View Details &rarr;</span>
-                </a>
-
-                <!-- Job Card 7: Photography -->
-                <a href="Photography.html" class="bg-white rounded-lg p-6 card-border hover:shadow-xl transition duration-300 ease-in-out transform hover:-translate-y-1 block">
-                    <img src="images/SeniorPicChair.jpg" alt="Photography" class="rounded-md mb-4 w-full h-40 object-cover">
-                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Photography</h3>
-                    <p class="text-gray-600 mb-4 text-sm">Personal Photography Work</p>
-                    <p class="text-gray-700 text-base mb-4 line-clamp-3">
-                        Occasionally do photography work for friends and family.
-                    </p>
-                    <span class="text-indigo-600 hover:text-indigo-800 font-medium">View Details &rarr;</span>
-                </a>
-
-                <!-- Education -->
-                <a href="Education.html" class="bg-white rounded-lg p-6 card-border hover:shadow-xl transition duration-300 ease-in-out transform hover:-translate-y-1 block">
-                    <img src="images/MSU.jpeg" alt="MSU" class="rounded-md mb-4 w-full h-40 object-cover">
-                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Education</h3>
-                    <p class="text-gray-600 mb-4 text-sm">BA in Multimedia Game Design</p>
-                    <p class="text-gray-700 text-base mb-4 line-clamp-3">
-                        Graduated College in May 2025
-                    </p>
-                    <span class="text-indigo-600 hover:text-indigo-800 font-medium">View Details &rarr;</span>
-                </a>
-
+        <!-- About -->
+        <section id="about" class="section">
+            <div class="wrap">
+                <h2>About Me</h2>
+                <div class="about">
+                    <div>
+                        <p>I'm a lighting designer for live events. At MediaQuest I plan the look, set up the lights and make sure everything works before the show starts. I also run video.</p>
+                        <p>I have a game design degree from Michigan State University, where I ran cameras and graphics for Big Ten Network broadcasts. I still build things on my own, mostly iPhone apps.</p>
+                        <p>My background also includes marketing, photography and video editing.</p>
+                    </div>
+                    <img src="images/home/graduation.webp" alt="Camden McClelland in a green Michigan State graduation gown by the Spartan statue" width="1080" height="720" loading="lazy">
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="bg-white py-16 md:py-24">
-        <div class="container mx-auto px-4 md:px-8 max-w-4xl">
-            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">My Skills</h2>
-            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 text-center">
-                <!-- Skill Item -->
-                <div class="bg-indigo-50 text-indigo-800 p-4 rounded-lg font-medium card-border transition duration-300">Unreal Engine</div>
-                <div class="bg-indigo-50 text-indigo-800 p-4 rounded-lg font-medium card-border transition duration-300">Unity</div>
-                <div class="bg-indigo-50 text-indigo-800 p-4 rounded-lg font-medium card-border transition duration-300">C++</div>
-                <div class="bg-indigo-50 text-indigo-800 p-4 rounded-lg font-medium card-border transition duration-300">C#</div>
-                <div class="bg-indigo-50 text-indigo-800 p-4 rounded-lg font-medium card-border transition duration-300">HTML</div>
-                <div class="bg-indigo-50 text-indigo-800 p-4 rounded-lg font-medium card-border transition duration-300">GML</div>
-                <div class="bg-indigo-50 text-indigo-800 p-4 rounded-lg font-medium card-border transition duration-300">GameMaker</div>
-                <div class="bg-indigo-50 text-indigo-800 p-4 rounded-lg font-medium card-border transition duration-300">Environment Design</div>
-                <div class="bg-indigo-50 text-indigo-800 p-4 rounded-lg font-medium card-border transition duration-300">UI/UX Design</div>
-                <div class="bg-indigo-50 text-indigo-800 p-4 rounded-lg font-medium card-border transition duration-300">Gameplay Mechanics</div>
-                <div class="bg-indigo-50 text-indigo-800 p-4 rounded-lg font-medium card-border transition duration-300">Photography</div>
-                <div class="bg-indigo-50 text-indigo-800 p-4 rounded-lg font-medium card-border transition duration-300">Videography</div>
-                <div class="bg-indigo-50 text-indigo-800 p-4 rounded-lg font-medium card-border transition duration-300">Digital Marketing</div>
-                <div class="bg-indigo-50 text-indigo-800 p-4 rounded-lg font-medium card-border transition duration-300">Adobe Photoshop</div>
-                <div class="bg-indigo-50 text-indigo-800 p-4 rounded-lg font-medium card-border transition duration-300">Adobe Premiere</div>
-                <div class="bg-indigo-50 text-indigo-800 p-4 rounded-lg font-medium card-border transition duration-300">Social Media Strategy</div>
-                <div class="bg-indigo-50 text-indigo-800 p-4 rounded-lg font-medium card-border transition duration-300">Git/Version Control</div>
-                <div class="bg-indigo-50 text-indigo-800 p-4 rounded-lg font-medium card-border transition duration-300">Stage Lighting</div>
-                <div class="bg-indigo-50 text-indigo-800 p-4 rounded-lg font-medium card-border transition duration-300">Professional Video/Live streaming</div>
-                <div class="bg-indigo-50 text-indigo-800 p-4 rounded-lg font-medium card-border transition duration-300">+ Much More!</div>
+        <!-- Apps: copy one <article> block to add a new app -->
+        <section id="apps" class="section tint">
+            <div class="wrap">
+                <h2>My iPhone Apps</h2>
+                <div class="grid grid-apps">
+                    <article class="card app-card">
+                        <img src="images/apps/slc-icon.webp" alt="" width="76" height="76" loading="lazy">
+                        <h3>Stage Lighting Calculator</h3>
+                        <p>Tells lighting designers how wide and how bright a beam will be on stage.</p>
+                        <p class="card-links"><a href="apps/stage-lighting-calculator.html" aria-label="View details for Stage Lighting Calculator">View details</a> <a href="https://apps.apple.com/us/app/stage-lighting-calculator/id6761039255" aria-label="Stage Lighting Calculator on the App Store">App Store</a></p>
+                    </article>
+                    <article class="card app-card">
+                        <img src="images/apps/bb-icon.webp" alt="" width="76" height="76" loading="lazy">
+                        <h3>Brain Break: Study Tool</h3>
+                        <p>A study timer with flashcards and quick mini-games for your breaks.</p>
+                        <p class="card-links"><a href="apps/brain-break-study-tool.html" aria-label="View details for Brain Break: Study Tool">View details</a> <a href="https://apps.apple.com/us/app/brain-break-study-tool/id6846955239" aria-label="Brain Break: Study Tool on the App Store">App Store</a></p>
+                    </article>
+                    <article class="card app-card">
+                        <img src="images/apps/lrc-icon.webp" alt="" width="76" height="76" loading="lazy">
+                        <h3>LRC Central</h3>
+                        <p>Seating, dice and a leaderboard for Left Right Center game nights.</p>
+                        <p class="card-links"><a href="apps/lrc-central.html" aria-label="View details for LRC Central">View details</a> <a href="https://apps.apple.com/us/app/lrc-central/id6773065253" aria-label="LRC Central on the App Store">App Store</a></p>
+                    </article>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="bg-gray-50 py-16 md:py-24">
-        <div class="container mx-auto px-4 md:px-8 max-w-3xl">
-            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">Get in Touch</h2>
-            <p class="text-center text-gray-700 mb-8 text-lg">
-                I'm always open to new opportunities and collaborations. Feel free to reach out!
-            </p>
-            <div class="bg-white rounded-lg p-8 card-border shadow-lg">
-                <form name="contact" method="POST" data-netlify="true" class="space-y-6">
+        <!-- Work -->
+        <section id="work" class="section">
+            <div class="wrap">
+                <h2>My Work</h2>
+                <div class="grid grid-work">
+                    <a class="card work-card" href="mediaquest.html">
+                        <img src="images/home/mediaquest.webp" alt="A stage lit by blue and violet moving lights" width="660" height="390" loading="lazy">
+                        <div>
+                            <h3>MediaQuest</h3>
+                            <p class="role">Lighting Designer</p>
+                            <p>Lighting and video for live events in Pittsburgh.</p>
+                            <span class="more">View details</span>
+                        </div>
+                    </a>
+                    <a class="card work-card" href="mobilenom.html">
+                        <img src="images/home/mobile-nom.webp" alt="Mobile Nom food truck finder logo" width="660" height="390" loading="lazy">
+                        <div>
+                            <h3>Mobile Nom</h3>
+                            <p class="role">Director of Marketing</p>
+                            <p>Marketing and content for a food truck finder app.</p>
+                            <span class="more">View details</span>
+                        </div>
+                    </a>
+                    <a class="card work-card" href="SpartanVision.html">
+                        <img src="images/home/big-ten-network.webp" alt="View past a broadcast camera at a Michigan State hockey game" width="660" height="390" loading="lazy">
+                        <div>
+                            <h3>Big Ten Network</h3>
+                            <p class="role">Camera and Graphics Operator</p>
+                            <p>Live sports broadcasts with Spartan Vision at Michigan State.</p>
+                            <span class="more">View details</span>
+                        </div>
+                    </a>
+                    <a class="card work-card" href="Simcoach.html">
+                        <img src="images/home/simcoach-games.webp" alt="Two printed Simcoach Summer 2024 flipbooks" width="660" height="390" loading="lazy">
+                        <div>
+                            <h3>Simcoach Games</h3>
+                            <p class="role">Former Marketing Intern and Freelancer</p>
+                            <p>Videos, headshots, flipbooks and website work.</p>
+                            <span class="more">View details</span>
+                        </div>
+                    </a>
+                    <a class="card work-card" href="personal.html">
+                        <img src="images/home/lane-casters.webp" alt="Lane Casters wizard bowling game" width="660" height="390" loading="lazy">
+                        <div>
+                            <h3>Personal Projects</h3>
+                            <p class="role">Lane Casters and more</p>
+                            <p>A wizard bowling game, logo design and my own brand.</p>
+                            <span class="more">View details</span>
+                        </div>
+                    </a>
+                    <a class="card work-card" href="UEFN.html">
+                        <img src="images/home/fortnite-maps.webp" alt="Unreal Engine logo" width="660" height="390" loading="lazy">
+                        <div>
+                            <h3>Fortnite Maps</h3>
+                            <p class="role">Game Designer and Developer</p>
+                            <p>Maps built in Unreal Engine and published to Fortnite.</p>
+                            <span class="more">View details</span>
+                        </div>
+                    </a>
+                    <a class="card work-card" href="Photography.html">
+                        <img src="images/home/photography.webp" alt="Two rugby players lifted high for a lineout" width="660" height="390" loading="lazy">
+                        <div>
+                            <h3>Photography</h3>
+                            <p class="role">Sports, seniors and couples</p>
+                            <p>Photo work for friends, family and local teams.</p>
+                            <span class="more">View details</span>
+                        </div>
+                    </a>
+                    <a class="card work-card" href="Education.html">
+                        <img src="images/home/michigan-state.webp" alt="Spartan Stadium at sunset during a football game" width="660" height="390" loading="lazy">
+                        <div>
+                            <h3>Education</h3>
+                            <p class="role">BA in Game Design</p>
+                            <p>Michigan State University, May 2025.</p>
+                            <span class="more">View details</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section tint">
+            <div class="wrap">
+                <h2>My Skills</h2>
+                <div class="grid grid-skills">
                     <div>
-                        <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Name</label>
-                        <input type="text" id="name" name="name" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm" placeholder="Your Name" required>
+                        <h3>Lighting and video</h3>
+                        <ul>
+                            <li>Stage lighting</li>
+                            <li>DMX setup</li>
+                            <li>Live video switching</li>
+                            <li>Camera operation</li>
+                            <li>Broadcast graphics</li>
+                        </ul>
                     </div>
                     <div>
-                        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
-                        <input type="email" id="email" name="email" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm" placeholder="your.email@example.com" required>
+                        <h3>Games and apps</h3>
+                        <ul>
+                            <li>Unreal Engine and UEFN</li>
+                            <li>Unity</li>
+                            <li>GameMaker</li>
+                            <li>C++ and C#</li>
+                            <li>Level design</li>
+                        </ul>
                     </div>
                     <div>
-                        <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
-                        <textarea id="message" name="message" rows="5" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm" placeholder="Your message..." required></textarea>
+                        <h3>Creative</h3>
+                        <ul>
+                            <li>Photography</li>
+                            <li>Videography</li>
+                            <li>Adobe Photoshop</li>
+                            <li>Adobe Premiere</li>
+                            <li>UI and UX design</li>
+                        </ul>
                     </div>
-                    <div class="text-center">
-                        <button type="submit" class="inline-flex justify-center py-3 px-6 border border-transparent shadow-sm text-base font-medium rounded-full text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 transition duration-300 ease-in-out transform hover:scale-105">
-                            Send Message
-                        </button>
+                    <div>
+                        <h3>Marketing</h3>
+                        <ul>
+                            <li>Social media strategy</li>
+                            <li>Digital marketing</li>
+                            <li>Content creation</li>
+                            <li>Print design</li>
+                        </ul>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section">
+            <div class="wrap narrow">
+                <h2>Get in Touch</h2>
+                <p class="lead">I'm always open to new opportunities. Feel free to reach out!</p>
+                <form class="card contact" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+                    <p hidden><label>Leave this empty: <input name="bot-field"></label></p>
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                    <button class="btn btn-solid" type="submit">Send message</button>
                 </form>
-                <p class="text-center text-gray-600 mt-6 text-sm">
-                    You can also connect with me on <a href="www.linkedin.com/in/camdenm" target="_blank" class="text-indigo-600 hover:underline">LinkedIn</a>.
-                </p>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- Footer Section -->
-    <footer class="bg-gray-800 text-white py-8">
-        <div class="container mx-auto text-center px-4 md:px-8">
-            <p>&copy; <span id="current-year"></span> Camden McClelland. All rights reserved.</p>
-            <div class="flex justify-center space-x-6 mt-4">
-
-                <!-- Social Media Links-->
-                <a href="https://www.linkedin.com/in/camdenm/" target="_blank" class="text-gray-400 hover:text-white transition duration-300">
-                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-                    </svg>
-                </a>
-
-                <a href="https://www.instagram.com/camden_mcclelland23/" target="_blank" class="text-gray-400 hover:text-white transition duration-300">
-                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                        <path fill-rule="evenodd" d="M12 0C8.74 0 8.333.014 7.053.072 5.775.132 4.905.333 4.14.636 3.375.948 2.77 1.353 2.155 1.96.854 3.26 0 4.791 0 6.426v11.148C0 19.209.854 20.74 2.155 22.042c.615.607 1.22.997 1.985 1.309.765.303 1.635.504 2.913.562C8.333 24 8.74 24 12 24s3.667-.014 4.947-.072c1.278-.06 2.148-.261 2.913-.564.765-.303 1.37-.708 1.985-1.312 1.301-1.301 2.155-2.832 2.155-4.468V6.426c0-1.635-.854-3.166-2.155-4.468C21.052 1.353 20.447.948 19.682.636 18.915.333 18.045.132 16.767.072 15.488.014 15.083 0 12 0zm0 2.163c3.217 0 3.585.016 4.85.071 1.17.055 1.8.245 2.224.41.564.228.988.487 1.488.989.5.5.766.923.995 1.488.165.424.356 1.054.41 2.224.057 1.265.071 1.633.071 4.85s-.014 3.585-.071 4.85c-.054 1.17-.245 1.8-.41 2.224-.228.564-.487.988-.989 1.488-.5.5-.923.766-1.488.995-.424.165-1.054.356-2.224.41-.698.032-1.066.046-4.85.046s-4.152-.014-4.85-.046c-1.17-.054-1.8-.245-2.224-.41-.564-.228-.988-.487-1.488-.989-.5-.5-.766-.923-.995-1.488-.165-.424-.356-1.054-.41-2.224-.057-1.265-.071-1.633-.071-4.85s.014-3.585.071-4.85c.054-1.17.245-1.8.41-2.224.228-.564.487-.988.989-1.488.5-.5.923-.766 1.488-.995.424-.165 1.054-.356 2.224-.41C8.415 2.179 8.819 2.163 12 2.163zm0 3.635c-3.442 0-6.237 2.795-6.237 6.237s2.795 6.237 6.237 6.237 6.237-2.795 6.237-6.237-2.795-6.237-6.237-6.237zm0 10.385c-2.298 0-4.148-1.85-4.148-4.148S9.702 7.852 12 7.852s4.148 1.85 4.148 4.148-1.85 4.148-4.148 4.148zm5.52-4.99a1.44 1.44 0 11-2.88 0 1.44 1.44 0 012.88 0z" clip-rule="evenodd" />
-                    </svg>
-                </a>
-
-                 <a href="https://github.com/Cmcclelland23" target="_blank" class="text-gray-400 hover:text-white transition duration-300">
-                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                        <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.47.087.68-.233.68-.522 0-.257-.009-.942-.014-1.848-2.782.603-3.369-1.34-3.369-1.34-.454-1.157-1.11-1.465-1.11-1.465-.908-.618.069-.606.069-.606 1.006.07 1.532 1.03 1.532 1.03.89 1.529 2.342 1.087 2.91.832.091-.646.35-1.087.636-1.338-2.22-.253-4.555-1.119-4.555-4.964 0-1.096.39-1.993 1.029-2.695-.103-.254-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.025A9.643 9.643 0 0112 6.684c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.025 2.747-1.025.546 1.379.202 2.396.099 2.65.64.702 1.029 1.599 1.029 2.695 0 3.853-2.339 4.707-4.566 4.956.359.307.678.915.678 1.846 0 1.338-.012 2.419-.012 2.747 0 .292.208.614.688.514C21.137 20.18 24 16.425 24 12.017 24 6.484 19.522 2 14 2h-2z" clip-rule="evenodd" />
-                    </svg>
-                </a>
+    <footer class="site-footer">
+        <div class="wrap">
+            <p>&copy; 2026 Camden McClelland. All rights reserved.</p>
+            <div class="links">
+                <a href="https://www.linkedin.com/in/camdenm/" rel="me">LinkedIn</a>
+                <a href="https://www.instagram.com/camden_mcclelland23/" rel="me">Instagram</a>
+                <a href="https://github.com/Cmcclelland23" rel="me">GitHub</a>
+                <a href="https://apps.apple.com/us/developer/camden-mcclelland/id1881843656">App Store</a>
+                <a href="privacy.html">App privacy policy</a>
             </div>
         </div>
     </footer>
-
-<!-- JavaScript for Mobile Menu and Current Year -->
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const mobileMenuButton = document.getElementById('mobile-menu-button');
-            const mobileMenu = document.getElementById('mobile-menu');
-            const navLinks = mobileMenu.querySelectorAll('a');
-
-            // Toggle mobile menu visibility
-            mobileMenuButton.addEventListener('click', function() {
-                mobileMenu.classList.toggle('hidden');
-            });
-
-            // Hide mobile menu when a link is clicked (for smooth scrolling)
-            navLinks.forEach(link => {
-                link.addEventListener('click', function() {
-                    mobileMenu.classList.add('hidden');
-                });
-            });
-
-            // Set current year in footer
-            document.getElementById('current-year').textContent = new Date().getFullYear();
-
-            // --- Desktop Work Dropdown Logic ---
-            const workDropdownButton = document.getElementById('work-dropdown-button');
-            const workDropdownMenu = document.getElementById('work-dropdown-menu');
-            const workDropdownArrow = document.getElementById('work-dropdown-arrow');
-
-            // Toggle dropdown visibility on button click
-            workDropdownButton.addEventListener('click', function(event) {
-                event.stopPropagation(); // Prevent document click from closing immediately
-                workDropdownMenu.classList.toggle('hidden');
-                workDropdownArrow.classList.toggle('rotate-180'); // Rotate arrow
-            });
-
-            // Close dropdown when clicking outside
-            document.addEventListener('click', function(event) {
-                if (!workDropdownButton.contains(event.target) && !workDropdownMenu.contains(event.target)) {
-                    workDropdownMenu.classList.add('hidden');
-                    workDropdownArrow.classList.remove('rotate-180'); // Reset arrow
-                }
-            });
-
-            // --- Mobile Work Dropdown Logic ---
-            const mobileWorkToggle = document.getElementById('mobile-work-toggle');
-            const mobileWorkSubmenu = document.getElementById('mobile-work-submenu');
-            const mobileWorkArrow = document.getElementById('mobile-work-arrow');
-
-            mobileWorkToggle.addEventListener('click', function() {
-                mobileWorkSubmenu.classList.toggle('hidden');
-                mobileWorkArrow.classList.toggle('rotate-180'); // Rotate arrow
-            });
-        });
-    </script>
-
 </body>
 </html>
-
